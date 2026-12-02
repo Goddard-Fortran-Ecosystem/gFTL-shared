@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Update CI to match build matrix of GFE
+- CI now uses the shared reusable workflows in
+  [ci-workflows](https://github.com/Goddard-Fortran-Ecosystem/ci-workflows),
+  and a changelog enforcer is added
 
 ## [1.12.0] - 2026-02-23
 

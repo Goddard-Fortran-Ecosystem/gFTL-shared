@@ -5,12 +5,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.13.0] - 2026-12-03
+
+### Removed support
+
+- The support window is now gfortran 14, 15 and 16 and the 3 most
+  recent yearly ifx releases (2024, 2025, 2026); see README.md
+  "Supported compilers".  The policy is shared with gFTL.
+- gfortran 12 and older: configure now fails.  gfortran 13 configures with a
+  warning and will be dropped in the next release.  Use
+  `-DGFTL_SHARED_ALLOW_UNSUPPORTED_COMPILER=ON` to configure anyway.
+- ifort: configure now fails; use ifx.
+
 ### Added
 
 - Windows CI workflow for MinGW `gfortran` and Intel `ifx`
 
 ### Changed
 
+- Updated gFTL to v1.18.0
 - Update CI to match build matrix of GFE
 - CI now uses the shared reusable workflows in
   [ci-workflows](https://github.com/Goddard-Fortran-Ecosystem/ci-workflows),

@@ -1,0 +1,10 @@
+name: "Enforce Changelog"
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+
+jobs:
+  changelog:
+    uses: Goddard-Fortran-Ecosystem/ci-workflows/.github/workflows/changelog.yml@main
+    with:
+      changelog-path: 'ChangeLog.md'

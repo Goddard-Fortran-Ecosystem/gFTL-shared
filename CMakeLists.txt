@@ -12,7 +12,7 @@ cmake_minimum_required(VERSION 3.24)
 # the library gftl-shared retain the hyphen (and lower case)
 
 project (GFTL_SHARED
-  VERSION 1.12.0
+  VERSION 1.13.0
   LANGUAGES Fortran)
 
 
@@ -33,6 +33,8 @@ set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 
 set(CMAKE_MODULE_PATH "${GFTL_SHARED_SOURCE_DIR}/cmake" ${CMAKE_MODULE_PATH})
 include(${CMAKE_Fortran_COMPILER_ID} RESULT_VARIABLE found)
+include(CompilerSupport)
+gftl_shared_check_compiler_support()
 if (WIN32)
   add_compile_definitions(_WIN32)
 endif()

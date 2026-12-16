@@ -22,3 +22,4 @@ jobs:
       submodules: true
       run-tests: false # gFTL-shared has no tests
       nvidia: true
+      lfortran: true

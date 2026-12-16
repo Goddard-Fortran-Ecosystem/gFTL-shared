@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Add `cmake/LFortran.cmake` with initial compiler flags for LFortran.
+- Enable LFortran in CI.
+
+### Changed
+
+- Updated gFTL to v1.19.0.
+- Report unrecognized Fortran compilers with a fatal CMake error pointing to `README.md`.
 
 ## [1.13.0] - 2026-12-03
 

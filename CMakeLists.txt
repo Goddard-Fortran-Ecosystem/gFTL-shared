@@ -12,7 +12,7 @@ cmake_minimum_required(VERSION 3.24)
 # the library gftl-shared retain the hyphen (and lower case)
 
 project (GFTL_SHARED
-  VERSION 1.14.0
+  VERSION 1.14.1
   LANGUAGES Fortran)
 
 
